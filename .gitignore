@@ -1,0 +1,10 @@
+.bruin.yml
+*.duckdb
+*duckdb.wal
+logs/
+
+logs/runs
+logs/*.log
+__pycache__/
+*.py[cod]
+logs/queries
